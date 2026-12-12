@@ -1,0 +1,13 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+blob-report/
+.playwright/
+*.log
+.DS_Store
+coverage/
+*.local.db
+*.sqlite
+.env
+.env.*

@@ -1,0 +1,296 @@
+{
+  "format": "paperworks",
+  "formatVersion": 1,
+  "publication": {
+    "id": "sample-harbor-notes",
+    "title": "Harbor Notes",
+    "pageSize": {
+      "width": 148,
+      "height": 210
+    },
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z",
+    "pages": [
+      {
+        "id": "harbor-p1",
+        "frames": [
+          {
+            "id": "harbor-cover-bg",
+            "name": "Cover background",
+            "x": 0,
+            "y": 0,
+            "w": 148,
+            "h": 210,
+            "kind": "shape",
+            "shape": "rect",
+            "fill": "#1f4e5f",
+            "stroke": "#1d1d1b",
+            "strokeWidth": 0
+          },
+          {
+            "id": "harbor-cover-art",
+            "name": "Cover illustration",
+            "x": 10,
+            "y": 34,
+            "w": 128,
+            "h": 92,
+            "kind": "image",
+            "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20320%20220%22%3E%0A%3Crect%20width%3D%22320%22%20height%3D%22220%22%20fill%3D%22%23f6c58b%22%2F%3E%0A%3Ccircle%20cx%3D%22236%22%20cy%3D%2282%22%20r%3D%2234%22%20fill%3D%22%23fbe7b5%22%2F%3E%0A%3Cpath%20d%3D%22M0%20130%20Q80%20100%20160%20130%20T320%20130%20V220%20H0Z%22%20fill%3D%22%232d6a7a%22%2F%3E%0A%3Cpath%20d%3D%22M0%20160%20Q80%20140%20160%20160%20T320%20160%20V220%20H0Z%22%20fill%3D%22%231f4e5f%22%2F%3E%0A%3Cpath%20d%3D%22M120%20112%20L210%20112%20L196%20128%20L132%20128Z%22%20fill%3D%22%237a3e2b%22%2F%3E%0A%3Cpath%20d%3D%22M160%20112%20V58%20L196%20106Z%22%20fill%3D%22%23fff6e6%22%2F%3E%0A%3Cpath%20d%3D%22M150%20112%20V76%20L124%20106Z%22%20fill%3D%22%23f3d9b1%22%2F%3E%0A%3C%2Fsvg%3E",
+            "alt": "Harbor at dusk with two sailboats",
+            "fit": "cover"
+          },
+          {
+            "id": "harbor-cover-title",
+            "name": "Cover title",
+            "x": 10,
+            "y": 138,
+            "w": 128,
+            "h": 22,
+            "kind": "text",
+            "content": "Harbor Notes",
+            "style": {
+              "font": "serif",
+              "sizePt": 30,
+              "bold": true,
+              "italic": false,
+              "align": "center",
+              "lineHeight": 1.1,
+              "color": "#f6ecd9"
+            }
+          },
+          {
+            "id": "harbor-cover-sub",
+            "name": "Cover subtitle",
+            "x": 10,
+            "y": 164,
+            "w": 128,
+            "h": 12,
+            "kind": "text",
+            "content": "A four-page field booklet",
+            "style": {
+              "font": "sans",
+              "sizePt": 12,
+              "bold": false,
+              "italic": false,
+              "align": "center",
+              "lineHeight": 1.35,
+              "color": "#f6ecd9"
+            }
+          }
+        ]
+      },
+      {
+        "id": "harbor-p2",
+        "frames": [
+          {
+            "id": "harbor-h2",
+            "name": "Heading",
+            "x": 12,
+            "y": 12,
+            "w": 124,
+            "h": 14,
+            "kind": "text",
+            "content": "Tides and Tables",
+            "style": {
+              "font": "serif",
+              "sizePt": 22,
+              "bold": true,
+              "italic": false,
+              "align": "left",
+              "lineHeight": 1.35,
+              "color": "#1f4e5f"
+            }
+          },
+          {
+            "id": "harbor-body",
+            "name": "Body text",
+            "x": 12,
+            "y": 30,
+            "w": 124,
+            "h": 120,
+            "kind": "text",
+            "content": "Slack water is the quiet window between tides, when the current barely moves.\n\nKeep a simple notebook: the time of high water, the wind direction, and how far the boats drifted on their moorings.\n\nRead the tables before you leave the slip, not after. A few minutes of planning keeps the afternoon calm.",
+            "style": {
+              "font": "serif",
+              "sizePt": 10.5,
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "lineHeight": 1.45,
+              "color": "#1d1d1b"
+            }
+          },
+          {
+            "id": "harbor-marker",
+            "name": "Tide marker",
+            "x": 104,
+            "y": 160,
+            "w": 32,
+            "h": 32,
+            "kind": "shape",
+            "shape": "ellipse",
+            "fill": "#f2c14e",
+            "stroke": "#1d1d1b",
+            "strokeWidth": 0.4
+          },
+          {
+            "id": "harbor-marker-label",
+            "name": "Marker label",
+            "x": 12,
+            "y": 168,
+            "w": 86,
+            "h": 14,
+            "kind": "text",
+            "content": "Slack water: 14:20",
+            "style": {
+              "font": "sans",
+              "sizePt": 10,
+              "bold": true,
+              "italic": false,
+              "align": "left",
+              "lineHeight": 1.35,
+              "color": "#1d1d1b"
+            }
+          }
+        ]
+      },
+      {
+        "id": "harbor-p3",
+        "frames": [
+          {
+            "id": "harbor-boat",
+            "name": "Boat photo",
+            "x": 12,
+            "y": 12,
+            "w": 124,
+            "h": 84,
+            "kind": "image",
+            "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20240%20160%22%3E%0A%3Crect%20width%3D%22240%22%20height%3D%22160%22%20fill%3D%22%23d7e6e0%22%2F%3E%0A%3Cpath%20d%3D%22M0%20110%20H240%20V160%20H0Z%22%20fill%3D%22%238fb8c4%22%2F%3E%0A%3Cpath%20d%3D%22M40%2096%20H200%20L182%20122%20H58Z%22%20fill%3D%22%23c4572f%22%2F%3E%0A%3Cpath%20d%3D%22M118%2096%20V26%20L178%2090Z%22%20fill%3D%22%23fdf8ef%22%2F%3E%0A%3Cpath%20d%3D%22M110%2096%20V42%20L66%2090Z%22%20fill%3D%22%23f2c14e%22%2F%3E%0A%3C%2Fsvg%3E",
+            "alt": "Small sailboat on a calm bay",
+            "fit": "cover"
+          },
+          {
+            "id": "harbor-caption",
+            "name": "Caption",
+            "x": 12,
+            "y": 98,
+            "w": 124,
+            "h": 10,
+            "kind": "text",
+            "content": "Figure 1. A calm morning on the bay.",
+            "style": {
+              "font": "sans",
+              "sizePt": 8.5,
+              "bold": false,
+              "italic": true,
+              "align": "left",
+              "lineHeight": 1.35,
+              "color": "#4a4a46"
+            }
+          },
+          {
+            "id": "harbor-callout",
+            "name": "Callout box",
+            "x": 12,
+            "y": 114,
+            "w": 124,
+            "h": 46,
+            "kind": "shape",
+            "shape": "rect",
+            "fill": "#f0e6d2",
+            "stroke": "#c4572f",
+            "strokeWidth": 0.6
+          },
+          {
+            "id": "harbor-callout-text",
+            "name": "Callout text",
+            "x": 18,
+            "y": 120,
+            "w": 112,
+            "h": 34,
+            "kind": "text",
+            "content": "Check the slack water before you cast off. If the wind is against the tide, wait for the next window.",
+            "style": {
+              "font": "sans",
+              "sizePt": 11,
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "lineHeight": 1.4,
+              "color": "#1d1d1b"
+            }
+          }
+        ]
+      },
+      {
+        "id": "harbor-p4",
+        "frames": [
+          {
+            "id": "harbor-back-bg",
+            "name": "Back background",
+            "x": 0,
+            "y": 0,
+            "w": 148,
+            "h": 210,
+            "kind": "shape",
+            "shape": "rect",
+            "fill": "#f0e6d2",
+            "stroke": "#1d1d1b",
+            "strokeWidth": 0
+          },
+          {
+            "id": "harbor-back-dot",
+            "name": "Decorative circle",
+            "x": 56,
+            "y": 26,
+            "w": 36,
+            "h": 36,
+            "kind": "shape",
+            "shape": "ellipse",
+            "fill": "#c4572f",
+            "stroke": "#1d1d1b",
+            "strokeWidth": 0
+          },
+          {
+            "id": "harbor-back-title",
+            "name": "Back title",
+            "x": 12,
+            "y": 80,
+            "w": 124,
+            "h": 16,
+            "kind": "text",
+            "content": "Next Issue",
+            "style": {
+              "font": "serif",
+              "sizePt": 20,
+              "bold": true,
+              "italic": false,
+              "align": "center",
+              "lineHeight": 1.35,
+              "color": "#1f4e5f"
+            }
+          },
+          {
+            "id": "harbor-back-body",
+            "name": "Back body",
+            "x": 16,
+            "y": 102,
+            "w": 116,
+            "h": 60,
+            "kind": "text",
+            "content": "Mooring knots\nFog signals\nReading a chart at low light",
+            "style": {
+              "font": "sans",
+              "sizePt": 11,
+              "bold": false,
+              "italic": false,
+              "align": "center",
+              "lineHeight": 1.6,
+              "color": "#1d1d1b"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
